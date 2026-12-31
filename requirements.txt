@@ -1,0 +1,16 @@
+# Core local model and embedding runtime
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.26.0
+
+# Tokenizer/model format helpers used by Hugging Face models
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+safetensors>=0.4.0
+
+# Runtime metrics helper used by embedding_text2sql_experiments.py
+psutil>=5.9.0
+
+# Notebook support for the included .ipynb experiments
+ipykernel>=6.29.0
+jupyter>=1.0.0

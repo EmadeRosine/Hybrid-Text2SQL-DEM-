@@ -1,0 +1,27 @@
+{
+  "total_predictions": 10,
+  "correct_predictions": 4,
+  "wrong_predictions": 6,
+  "accuracy_pct": 40.0,
+  "missing_or_bad_input_rows": 0,
+  "runtime_error_rows": 0,
+  "failure_counts": {
+    "wrong_prediction": 6
+  },
+  "errors_by_database_or_category": {
+    "concert_singer": 6
+  },
+  "errors_by_query_family": {
+    "unknown": 6
+  },
+  "confidence_summary": {
+    "available": false,
+    "min": null,
+    "max": null,
+    "avg": null
+  },
+  "exact_match_pct": 20.0,
+  "execution_match_pct": 40.0,
+  "valid_sql_pct": 100.0,
+  "total": 10
+}

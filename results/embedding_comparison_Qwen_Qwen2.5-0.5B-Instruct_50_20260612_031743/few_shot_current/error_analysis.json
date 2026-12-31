@@ -1,0 +1,26 @@
+{
+  "mode": "few_shot_current",
+  "failure_counts": {
+    "invalid_unknown_table": 5,
+    "invalid_unknown_column": 16,
+    "valid_but_wrong_semantics": 1
+  },
+  "most_common_failures": [
+    [
+      "invalid_unknown_column",
+      16
+    ],
+    [
+      "invalid_unknown_table",
+      5
+    ],
+    [
+      "valid_but_wrong_semantics",
+      1
+    ]
+  ],
+  "recommendations": [
+    "Improve schema-linking recall and identifier constraints.",
+    "Inspect retrieved examples and schema selection for semantic mismatch."
+  ]
+}

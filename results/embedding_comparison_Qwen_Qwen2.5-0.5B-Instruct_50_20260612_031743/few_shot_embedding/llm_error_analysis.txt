@@ -1,0 +1,35 @@
+### Technical Error Analysis
+
+#### 1. Dominant Errors and Their Patterns
+
+**Dominant Error Pattern:** 
+- **Wrong Sort Direction**: The query consistently returns incorrect results when sorting by `age` in descending order (`ORDER BY age DESC`). This suggests that the database might be using an incorrect data type or ordering mechanism for the `age` field.
+
+**Likely Causes:**
+- **Data Type Misuse**: The `age` field could be being used as a primary key or index, leading to incorrect sorting behavior.
+- **Incorrect Data Types**: The `age` field might be stored as a string instead of an integer, causing issues during sorting operations.
+
+**Setting-Specific Recommendations:**
+- **Database Schema Review**: Ensure that the `age` field is correctly defined as an integer type and that it is indexed properly.
+- **Data Validation**: Validate the input data types before performing sorting operations.
+
+**What Should Be Compared with Other Settings:**
+- **Other Retrieval Queries**: Compare the performance of this query with others to identify if it's a unique issue.
+- **Schema Linking**: Check if the schema linking is correct and if the `age` field is linked appropriately.
+
+#### 2. Likely Causes in Retrieval, Schema Linking, Prompting, or Generation
+
+**Retrieval Query:**
+- **Invalid Unknown Column**: The query incorrectly references a column named `T2.Capacity`, which does not exist in the `stadium` table. This suggests that the `capacity` column might be missing or misused.
+- **No Such Column**: The query also fails to find the `capacity` column, indicating that the database might be unable to locate the required information.
+
+**Schema Linking:**
+- **Invalid Unknown Table**: The query attempts to join two tables (`stadium` and `concert`) without specifying the correct table names. This could lead to unexpected behavior or errors.
+- **No Such Table**: The query also fails to find the `stadium` table, suggesting that the database might be unable to locate the required information.
+
+**Prompting/Generation:**
+- **Invalid Syntax or Runtime Function**: The query contains syntax errors or uses functions that are not supported by the current database system.
+- **No Such Function**: The query also fails to find any function related to `stadium_capacity`.
+
+**Setting-Specific Recommendations:**
+- **Database Schema Review**: Ensure that the `stadium` and `concert` tables

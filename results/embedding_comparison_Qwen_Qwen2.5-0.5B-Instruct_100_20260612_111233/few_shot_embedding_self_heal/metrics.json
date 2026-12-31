@@ -1,0 +1,38 @@
+{
+  "total": 100,
+  "exact_match_pct": 27.0,
+  "execution_match_pct": 59.0,
+  "valid_sql_pct": 71.0,
+  "parser_acceptance_pct": 71.0,
+  "repair_used_pct": 31.0,
+  "average_latency_seconds": 20.675,
+  "p50_latency_seconds": 13.531,
+  "p95_latency_seconds": 48.213,
+  "failure_counts": {
+    "wrong_sort_direction": 1,
+    "parser_unknown_column": 22,
+    "parser_unknown_table": 5,
+    "invalid_syntax_or_runtime": 2,
+    "unnecessary_join": 5,
+    "valid_but_wrong_semantics": 6
+  },
+  "query_family_counts": {
+    "aggregation": 36,
+    "ordering": 1,
+    "grouping": 2,
+    "distinct+filter": 3,
+    "filter": 5,
+    "simple_select": 44,
+    "distinct": 1,
+    "aggregation+distinct": 5,
+    "aggregation+grouping": 2,
+    "aggregation+filter": 1
+  },
+  "peak_observed_process_memory_mb": 2167.29,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "mode": "few_shot_embedding_self_heal",
+  "retrieval": "embedding",
+  "schema_linking": "embedding",
+  "self_heal": true,
+  "sample_size": 100
+}

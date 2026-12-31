@@ -1,0 +1,43 @@
+{
+  "mode": "few_shot_embedding_self_heal",
+  "failure_counts": {
+    "wrong_sort_direction": 1,
+    "parser_unknown_column": 22,
+    "parser_unknown_table": 5,
+    "invalid_syntax_or_runtime": 2,
+    "unnecessary_join": 5,
+    "valid_but_wrong_semantics": 6
+  },
+  "most_common_failures": [
+    [
+      "parser_unknown_column",
+      22
+    ],
+    [
+      "valid_but_wrong_semantics",
+      6
+    ],
+    [
+      "parser_unknown_table",
+      5
+    ],
+    [
+      "unnecessary_join",
+      5
+    ],
+    [
+      "invalid_syntax_or_runtime",
+      2
+    ],
+    [
+      "wrong_sort_direction",
+      1
+    ]
+  ],
+  "recommendations": [
+    "Improve schema-linking recall and constrain generated identifiers.",
+    "Improve foreign-key path selection and join demonstrations.",
+    "Add ordering-direction examples and explicit prompt rules.",
+    "Inspect retrieved examples and schema selection for semantic mismatch."
+  ]
+}

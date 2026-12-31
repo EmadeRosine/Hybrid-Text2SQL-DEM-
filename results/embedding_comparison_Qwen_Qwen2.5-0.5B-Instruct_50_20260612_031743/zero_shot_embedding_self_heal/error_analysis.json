@@ -1,0 +1,37 @@
+{
+  "mode": "zero_shot_embedding_self_heal",
+  "failure_counts": {
+    "valid_but_wrong_semantics": 3,
+    "invalid_unknown_table": 4,
+    "invalid_unknown_column": 10,
+    "unnecessary_distinct": 2,
+    "unnecessary_join": 1
+  },
+  "most_common_failures": [
+    [
+      "invalid_unknown_column",
+      10
+    ],
+    [
+      "invalid_unknown_table",
+      4
+    ],
+    [
+      "valid_but_wrong_semantics",
+      3
+    ],
+    [
+      "unnecessary_distinct",
+      2
+    ],
+    [
+      "unnecessary_join",
+      1
+    ]
+  ],
+  "recommendations": [
+    "Improve schema-linking recall and identifier constraints.",
+    "Improve foreign-key path selection and join demonstrations.",
+    "Inspect retrieved examples and schema selection for semantic mismatch."
+  ]
+}

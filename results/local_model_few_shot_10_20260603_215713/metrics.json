@@ -1,0 +1,31 @@
+{
+  "total_predictions": 10,
+  "correct_predictions": 1,
+  "wrong_predictions": 9,
+  "accuracy_pct": 10.0,
+  "missing_or_bad_input_rows": 0,
+  "runtime_error_rows": 0,
+  "failure_counts": {
+    "wrong_prediction": 9
+  },
+  "errors_by_database_or_category": {
+    "unknown": 9
+  },
+  "errors_by_query_family": {
+    "unknown": 9
+  },
+  "confidence_summary": {
+    "available": false,
+    "min": null,
+    "max": null,
+    "avg": null
+  },
+  "exact_match_pct": 10.0,
+  "raw_exact_match_pct": 10.0,
+  "corrected_exact_match_pct": 10.0,
+  "execution_match_pct": 10.0,
+  "raw_execution_match_pct": 70.0,
+  "corrected_execution_match_pct": 10.0,
+  "valid_sql_pct": 10.0,
+  "total": 10
+}

@@ -1,0 +1,35 @@
+### Technical Error Analysis
+
+#### 1. Dominant Error Patterns
+**Dominant Errors:** 
+- **Valid But Wrong Semantics (VBS):** The most common error pattern is `valid_but_wrong_semantics`, which occurs when the predicted SQL query does not match the actual SQL query used for the task. This suggests that the prediction might be incorrect due to an issue with the data source or the SQL query itself.
+
+**Likely Causes:**
+- **Data Source Issues:** If the data source is unreliable or incomplete, the SQL query may not reflect the correct information.
+- **SQL Query Syntax:** Incorrect syntax or formatting can lead to VBS errors.
+- **Database Schema Changes:** Changes in the database schema can affect how the SQL query is interpreted.
+
+**Setting Recommendations:**
+- **Review Data Sources:** Ensure that the data being queried matches the expected data sources.
+- **Check SQL Queries:** Verify that the SQL queries used for the tasks are accurate and do not contain any syntax errors.
+- **Update Database Schema:** If necessary, update the database schema to ensure compatibility with the SQL queries.
+
+#### 2. Likely Causes in Retrieval, Schema Linking, Prompting, or Generation
+**Retrieval:**
+- **No Such Table:** The retrieval process could result in a `no such table` error if the target table does not exist in the database.
+- **Incorrect Table Name:** If the table name is misspelled or incorrectly formatted, it could cause a `no such table` error.
+
+**Schema Linking:**
+- **Embedding Schema:** If the embedding model is not correctly linked to the schema, it could lead to schema mismatches, resulting in `no such table` errors.
+- **Model Compatibility:** Ensure that the embedding model is compatible with the schema changes made during the task.
+
+**Prompting/Generation:**
+- **Invalid Input:** If the input provided by the user contains invalid characters or syntax, it could result in `invalid_input` errors.
+- **Query Complexity:** Complex queries involving multiple tables or conditions could lead to `invalid_input` errors.
+
+**Setting Recommendations:**
+- **Validate Inputs:** Always validate inputs to prevent potential `invalid_input` errors.
+- **Use Correct Embedding Model:** Ensure the embedding model is compatible with the schema changes made during the task.
+- **Review Query Format:** Check the format of the SQL queries used for the tasks to avoid `no such table` errors.
+
+#### 3

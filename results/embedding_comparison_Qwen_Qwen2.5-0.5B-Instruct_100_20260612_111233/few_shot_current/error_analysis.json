@@ -1,0 +1,44 @@
+{
+  "mode": "few_shot_current",
+  "failure_counts": {
+    "parser_unknown_table": 5,
+    "parser_unknown_column": 19,
+    "parser_structural_rejection": 2,
+    "valid_but_wrong_semantics": 4,
+    "unnecessary_join": 3,
+    "unnecessary_filter": 1
+  },
+  "most_common_failures": [
+    [
+      "parser_unknown_column",
+      19
+    ],
+    [
+      "parser_unknown_table",
+      5
+    ],
+    [
+      "valid_but_wrong_semantics",
+      4
+    ],
+    [
+      "unnecessary_join",
+      3
+    ],
+    [
+      "parser_structural_rejection",
+      2
+    ],
+    [
+      "unnecessary_filter",
+      1
+    ]
+  ],
+  "recommendations": [
+    "Inspect malformed clauses, quotes, and parentheses rejected before execution.",
+    "Improve schema-linking recall and constrain generated identifiers.",
+    "Improve foreign-key path selection and join demonstrations.",
+    "Improve condition extraction and value grounding.",
+    "Inspect retrieved examples and schema selection for semantic mismatch."
+  ]
+}

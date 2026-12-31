@@ -1,0 +1,44 @@
+### Technical Error Analysis for Zero-Shot Embedding Schema
+
+#### 1. Dominant Error Patterns
+**Dominant Errors:** 
+- **Invalid Syntax/Runtime**: Near `IN` query contains an incorrect syntax.
+- **Unknown Table**: No such table exists in the database.
+- **Unknown Column**: No such column exists in the database.
+- **No Such Table**: The table does not exist in the database.
+
+**Likely Causes:**
+- Retrieval: Incorrect SQL query format.
+- Schema Linking: Missing necessary tables.
+- Prompting: Incorrect input data.
+- Generation: Incorrect SQL execution plan.
+
+#### 2. Likely Causes in Retrieval, Schema Linking, Prompting, or Generation
+- **Retrieval**: Incorrect SQL query format.
+- **Schema Linking**: Missing necessary tables.
+- **Prompting**: Incorrect input data.
+- **Generation**: Incorrect SQL execution plan.
+
+#### 3. Setting-Specific Recommendations
+- **Zero-Shot Embedding Schema**: Ensure correct SQL query format, missing necessary tables, and proper prompt handling.
+- **Retrieval**: Use consistent SQL query formats across different scenarios.
+- **Schema Linking**: Verify that required tables are linked correctly.
+- **Prompting**: Implement robust validation mechanisms to handle unexpected inputs.
+- **Generation**: Optimize SQL execution plans to reduce runtime errors.
+
+#### 4. Comparison with Other Settings
+- **Setting-Aggregate Metrics**: Ensure consistent aggregation metrics across different settings.
+- **Setting-Prediction Accuracy**: Compare prediction accuracy across different settings.
+- **Setting-Execution Time**: Evaluate execution time differences between different settings.
+- **Setting-Query Family Count**: Assess query family counts across different settings.
+- **Setting-Model**: Compare model performance across different models.
+- **Setting-Mode**: Ensure consistency in mode selection across settings.
+- **Setting-Retrieval**: Validate retrieval logic across different settings.
+- **Setting-Schema Linking**: Check schema linking practices across different settings.
+- **Setting-Self-Help**: Evaluate self-healing capabilities across different settings.
+- **Setting-Sample Size**: Ensure consistent sample size across different settings.
+- **Setting-Model**: Compare model performance across different models.
+- **Setting-Mode**: Ensure consistency in mode selection across settings.
+- **Setting-Retrieval**: Validate retrieval logic across different settings.
+- **Setting-Schema Linking**: Check schema linking practices across different settings.
+- **Setting-Self-Help**:

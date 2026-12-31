@@ -1,0 +1,26 @@
+### Technical Error Analysis
+
+#### 1. Dominant Error Patterns
+- **Parser Unknown Table**: This indicates that the SQL query was unable to find a table named `singer_in_concert` when attempting to retrieve data related to singers.
+- **Valid But Wrong Semantics**: The query plan shows no specific issue but suggests that the database might not recognize the structure of the tables involved.
+- **Query Plan No Such Table**: This implies that the database does not recognize the table `concert_singer`.
+- **No Specific Cause Identified**: There is no clear pattern or common cause for these errors across different settings.
+
+#### 2. Likely Causes in Retrieval, Schema Linking, Prompting, or Generation
+- **Retrieval**: The failure occurred due to an unknown table (`concert_singer`). This could indicate issues with the database schema or indexing.
+- **Schema Linking**: The failure also points towards a problem with the schema linking between tables. It suggests that the database is trying to link tables incorrectly.
+- **Prompting**: The failure seems to be related to the prompt used during the prediction process. It could be due to incorrect prompts or syntax errors.
+- **Generation**: The failure may stem from the generation of the SQL query itself. It could be due to incorrect logic or syntax in the generated code.
+
+#### 3. Setting-Specific Recommendations
+- **Setting 1 (Zero-shot Embedding Self-Healing)**: 
+  - **Recommendation**: Ensure that the database schema is correctly linked and indexed. Verify that the tables being queried exist and are properly structured.
+  - **Comparison**: Compare this setting against another similar scenario where the same query fails. If it works, then this setting is likely correct; otherwise, consider adjusting the schema or indexing.
+  
+- **Setting 2 (Embedding Model)**:
+  - **Recommendation**: Review the embedding model's parameters and ensure they are appropriate for the dataset and task at hand.
+  - **Comparison**: Compare this setting against another similar scenario where the same query fails. If it works, then this setting is likely correct; otherwise, consider adjusting the embedding model.
+  
+- **Setting 3 (Self-Healing)**:
+  - **Recommendation**: Check if the self-healing feature is enabled and configured correctly. Ensure that the self-healing mechanism is functioning as expected.
+  - **Comparison**: Compare this setting against another similar scenario where the same query fails. If it works

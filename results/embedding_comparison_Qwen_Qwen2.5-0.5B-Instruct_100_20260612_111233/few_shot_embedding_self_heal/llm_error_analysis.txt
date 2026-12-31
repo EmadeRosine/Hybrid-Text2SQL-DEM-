@@ -1,0 +1,33 @@
+### Technical Error Analysis
+
+#### 1. Dominant Errors and Their Patterns
+
+**Dominant Errors:**
+- **Wrong Sort Direction:** This error occurs when the order of columns returned by the database does not match the expected order specified in the SQL query.
+- **Parser Unknown Column:** This error happens when a column that is part of the query but not defined in the database is used as an index column.
+- **Query Plan Issues:** The query plan contains no specific issues related to the database itself, but it may indicate problems with the SQL query execution plan.
+- **No Such Table/Column:** The query uses a table named `station` which does not exist in the database.
+- **No Such Function:** The query uses a function called `YEAR`, which is not available in the database.
+- **Invalid Syntax or Runtime:** The query syntax is incorrect, leading to runtime errors.
+
+**Likely Causes:**
+- **Database Schema Changes:** If the database schema has been changed since the last update, the query might not work correctly due to changes in the data model.
+- **Incorrect Query Execution Plan:** The query execution plan might contain issues that prevent it from running efficiently.
+- **Missing Dependencies:** There could be missing dependencies or configurations in the environment where the query is being executed that affect the query's ability to run.
+
+**Setting-Specific Recommendations:**
+- **Review Database Schema:** Ensure that the database schema matches the requirements of the query.
+- **Check Query Execution Plan:** Use tools like EXPLAIN PLAN to analyze the query execution plan and identify any potential issues.
+- **Update Environment Configuration:** Verify that all necessary dependencies are installed and configured correctly.
+
+#### 2. Retrieval, Schema Linking, Prompting, or Generation Recommendations
+
+**Retrieval Recommendations:**
+- **Use Explicit Columns:** Instead of using implicit columns like `age`, use explicit columns directly in the query if possible.
+- **Optimize Indexes:** Ensure that indexes are properly indexed to speed up the query execution.
+- **Avoid Using Unnecessary Functions:** Avoid using functions like `YEAR` unless they are explicitly required by the query.
+
+**Schema Linking Recommendations:**
+- **Verify Schema Consistency:** Check if the schema linking tables (`stadium`, `concert`, etc.) are consistent with each other.
+- **Ensure Proper Data Types:** Make sure that the data types used in the query match those in the database.
+- **Use Correct Tables:** Ensure that the correct tables

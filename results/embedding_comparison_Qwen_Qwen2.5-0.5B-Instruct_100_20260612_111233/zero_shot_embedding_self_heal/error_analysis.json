@@ -1,0 +1,43 @@
+{
+  "mode": "zero_shot_embedding_self_heal",
+  "failure_counts": {
+    "parser_unknown_table": 5,
+    "valid_but_wrong_semantics": 6,
+    "parser_unknown_column": 17,
+    "parser_structural_rejection": 8,
+    "unnecessary_distinct": 1,
+    "unnecessary_join": 5
+  },
+  "most_common_failures": [
+    [
+      "parser_unknown_column",
+      17
+    ],
+    [
+      "parser_structural_rejection",
+      8
+    ],
+    [
+      "valid_but_wrong_semantics",
+      6
+    ],
+    [
+      "parser_unknown_table",
+      5
+    ],
+    [
+      "unnecessary_join",
+      5
+    ],
+    [
+      "unnecessary_distinct",
+      1
+    ]
+  ],
+  "recommendations": [
+    "Inspect malformed clauses, quotes, and parentheses rejected before execution.",
+    "Improve schema-linking recall and constrain generated identifiers.",
+    "Improve foreign-key path selection and join demonstrations.",
+    "Inspect retrieved examples and schema selection for semantic mismatch."
+  ]
+}

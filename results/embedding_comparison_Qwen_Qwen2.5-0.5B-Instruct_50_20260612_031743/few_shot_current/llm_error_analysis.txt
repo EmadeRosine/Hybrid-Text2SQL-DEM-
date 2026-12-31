@@ -1,0 +1,60 @@
+### Technical Error Analysis for Few-Shot Current Settings
+
+#### 1. Dominant Errors and Their Patterns
+**Aggregation Metrics:**
+- **Total:** 50
+- **Exact Match Pct:** 20.0%
+- **Execution Match Pct:** 56.0%
+- **Valid SQL Pct:** 58.0%
+
+**Query Family Metrics:**
+- **Aggregate:** 17
+- **Ordering:** 1
+- **Grouping:** 1
+- **Distinct+Filter:** 3
+- **Filter:** 5
+- **Simple Select:** 18
+- **Distinct:** 1
+- **Aggregation+Distinct:** 1
+- **Aggregation+Grouping:** 2
+- **Aggregation+Filter:** 1
+
+**Peak Observed Process Memory MB:**
+- 2104.82 MB
+
+**Model:**
+- Qwen/Qwen2.5-0.5B-Instruct
+
+**Mode:**
+- few_shot_current
+
+**Retrieval:**
+- lexical
+
+**Schema Linking:**
+- lexical
+
+**Self-Help:**
+- False
+
+**Sample Size:**
+- 50
+
+**Failure Counts:**
+- Invalid Unknown Table: 5
+- Invalid Unknown Column: 16
+- Valid But Wrong Semantics: 1
+
+**Error Details:**
+- No such table: concert_singer
+- No such column: T2.Age
+
+**Setting Recommendations:**
+- Ensure that the query family metric (e.g., ordering, grouping, distinct+filter) is correctly set to avoid issues like this.
+- Verify that the schema linking is correct and that the self-help flag is enabled if necessary.
+- Consider adding more specific error messages to help diagnose the issue further.
+
+#### 2. Likely Causes in Retrieval, Schema Linking, Prompting, or Generation
+- **Retrieval:** The use of `DISTINCT` can lead to performance issues due to the overhead of creating and maintaining unique identifiers. This could cause the execution match percentage to drop significantly.
+- **Schema Linking:** Incorrectly linking tables can result in incorrect data being used in the query. For example, using `concert_singer` instead of `singer` might lead to an incorrect result.
+- **Prompting:** If the prompt is too broad or contains multiple conditions, it may lead to unexpected results

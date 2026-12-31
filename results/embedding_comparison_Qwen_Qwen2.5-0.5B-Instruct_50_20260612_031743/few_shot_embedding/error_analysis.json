@@ -1,0 +1,43 @@
+{
+  "mode": "few_shot_embedding",
+  "failure_counts": {
+    "wrong_sort_direction": 1,
+    "invalid_unknown_column": 12,
+    "invalid_unknown_table": 6,
+    "invalid_syntax_or_runtime": 1,
+    "unnecessary_join": 3,
+    "valid_but_wrong_semantics": 1
+  },
+  "most_common_failures": [
+    [
+      "invalid_unknown_column",
+      12
+    ],
+    [
+      "invalid_unknown_table",
+      6
+    ],
+    [
+      "unnecessary_join",
+      3
+    ],
+    [
+      "wrong_sort_direction",
+      1
+    ],
+    [
+      "invalid_syntax_or_runtime",
+      1
+    ],
+    [
+      "valid_but_wrong_semantics",
+      1
+    ]
+  ],
+  "recommendations": [
+    "Improve schema-linking recall and identifier constraints.",
+    "Improve foreign-key path selection and join demonstrations.",
+    "Add ordering-direction examples and explicit prompt rules.",
+    "Inspect retrieved examples and schema selection for semantic mismatch."
+  ]
+}

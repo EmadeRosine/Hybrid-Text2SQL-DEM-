@@ -1,0 +1,22 @@
+Experiment Summary
+==================
+
+model: local_model
+mode: few_shot
+num_samples: 50
+source_csv: few_shot_best_sql_50.csv
+
+Total predictions: 50
+Correct predictions: 21
+Wrong predictions: 29
+Accuracy: 42.0%
+Runtime/skipped/error rows: 0
+Missing or bad input rows: 0
+
+Failure patterns:
+- wrong_prediction: 29
+
+Likely reasons for poor predictions:
+- Noisy input data, missing values, wrong labels, or incompatible input format.
+- Class imbalance or insufficient training data for harder SQL categories.
+- Poor preprocessing, weak schema linking, model underfitting/overfitting, or wrong feature scaling.

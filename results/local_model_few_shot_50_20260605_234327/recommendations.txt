@@ -1,0 +1,12 @@
+Recommendations
+===============
+
+- Tune hyperparameters or improve the model architecture because overall accuracy is low.
+- Collect more training/evaluation data and check for class imbalance across query families.
+- Improve preprocessing and clean noisy or missing dataset values.
+- Balance classes or query families when one category has many errors.
+- Use better evaluation metrics where exact match is too strict, such as execution accuracy and query-family breakdowns.
+- Improve model architecture or prompting if underfitting/overfitting patterns persist.
+- Save model checkpoints for reproducible comparisons.
+- Check labels manually for high-impact failures to rule out wrong ground truth SQL.
+- Verify feature scaling and input formatting if the model is reused outside the Spider Text-to-SQL format.
